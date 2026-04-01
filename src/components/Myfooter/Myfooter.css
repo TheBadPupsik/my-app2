@@ -1,0 +1,27 @@
+.Myfooter {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 1rem 2rem;
+    background: #1a1a1a;
+    border-top: 1px solid #333;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.Myfooter h3 {
+    font-size: 13px;
+    font-weight: 400;
+    color: #ffffff;
+    margin: 0;
+}
+
+.Myfooter h4 {
+    font-size: 12px;
+    font-weight: 400;
+    color: #888;
+    margin: 0;
+}

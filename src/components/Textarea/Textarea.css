@@ -1,0 +1,23 @@
+.Textarea {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 8px;
+}
+
+.Textarea h1 {
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+    margin: 0 0 1rem;
+}
+
+.Textarea p {
+    font-size: 14px;
+    font-weight: 400;
+    color: #888;
+    line-height: 1.7;
+    margin: 0;
+}

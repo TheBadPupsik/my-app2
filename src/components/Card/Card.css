@@ -1,0 +1,35 @@
+.CardGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 16px;
+    padding: 1.5rem 2rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.CardOverlay {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    padding: 3%;
+
+}
+
+.CardOverlay img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #d0c7c7;
+
+}
+
+.CardOverlay h3 {
+    font-size: 14px;
+    font-weight: 400;
+    color: #ffffff;
+    padding: 10px;
+    margin: 0;
+}
